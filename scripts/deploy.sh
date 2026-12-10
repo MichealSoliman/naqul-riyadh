@@ -13,7 +13,7 @@ HOST="naqul-riyadh"
 WEBROOT="domains/naqul-riyadh.com/public_html"
 BACKUPS="backups/naqul-riyadh"
 KEEP=10
-EXCLUDES=(':(exclude).github' ':(exclude)scripts')
+EXCLUDES=(':(exclude).github' ':(exclude)scripts' ':(exclude).gitattributes')
 
 cd "$(git rev-parse --show-toplevel)"
 REV=$(git rev-parse --short HEAD)
