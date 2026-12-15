@@ -1844,3 +1844,8 @@ body.post .site-footer .footer-contact-item { color: #cbd5e1; margin-bottom: 16p
 .footer-contact-item .whatsapp-link { display: inline; padding: 0; background: none; box-shadow: none; }
 .footer-contact-item .whatsapp-link::before { content: none; }
 .footer-contact-item .whatsapp-link:hover { background: none; box-shadow: none; transform: none; }
+
+/* First (blue) block: readable heading and breadcrumb. Large square photos: capped height. */
+.home > .home-sec:first-of-type h2 { color: #ffffff; }
+.home > .home-sec:first-of-type > a:first-child:not(.btn) { color: #bae6fd; margin-inline-end: 8px; }
+.home-sec > img[height="1024"] { width: 100%; height: auto; max-height: 420px; object-fit: cover; }
