@@ -676,3 +676,91 @@
 
 .hp-tile:not(:has(a))::after { display: none; }
 
+
+/* ---------- Moving sections ---------- */
+.hp-hero-sub {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 600;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.hp-hero h1:has(+ .hp-hero-sub) { margin-bottom: 14px; }
+
+.hp-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--text-heading);
+}
+
+.hp-card > p a,
+.hp-lead a,
+.hp-split p a,
+.hp-faq details p a { color: var(--primary); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+.hp-moving .hp-card { border-top: 3px solid var(--primary); }
+
+.hp-split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 44px;
+  align-items: center;
+}
+
+.hp-split h2 {
+  margin: 0 0 16px;
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 900;
+  line-height: 1.45;
+  color: var(--text-heading);
+}
+
+.hp-split p:not(.hp-eyebrow) { margin: 0 0 14px; color: #475569; font-size: 16px; line-height: 1.95; }
+.hp-split ul { margin: 0 0 16px; padding-right: 22px; color: #475569; line-height: 2; }
+.hp-split ul li::marker { color: var(--primary); }
+.hp-split figure { margin: 0; }
+.hp-split figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md); }
+
+.hp-steps {
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hp-steps li { counter-increment: step; text-align: center; }
+
+.hp-steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.hp-steps h3 { margin: 0 0 6px; font-size: 1.1rem; font-weight: 800; color: var(--text-heading); }
+.hp-steps p { margin: 0; color: #64748b; font-size: 15px; line-height: 1.85; }
+
+.hp-narrow { max-width: 860px; margin: 0 auto; }
+
+@media (max-width: 991px) {
+  .hp-split { grid-template-columns: 1fr; gap: 28px; }
+  .hp-steps { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .hp-steps { grid-template-columns: 1fr; }
+}
