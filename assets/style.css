@@ -1833,3 +1833,14 @@ body.post .related-grid { grid-template-columns: repeat(4, 1fr); }
   .related-grid a { font-size: 13.5px; }
   .related-cta { flex-direction: column; align-items: stretch; text-align: center; }
 }
+
+/* ==========================================================================
+   Article fixes: full-width lead image on phones, readable footer text
+   ========================================================================== */
+body.post .content figure { margin: 0 0 26px; }
+body.post .content figure img { width: 100%; height: auto; border-radius: var(--radius-md); }
+body.post .site-footer p { color: #94a3b8; font-size: 15px; line-height: 1.85; }
+body.post .site-footer .footer-contact-item { color: #cbd5e1; margin-bottom: 16px; }
+.footer-contact-item .whatsapp-link { display: inline; padding: 0; background: none; box-shadow: none; }
+.footer-contact-item .whatsapp-link::before { content: none; }
+.footer-contact-item .whatsapp-link:hover { background: none; box-shadow: none; transform: none; }
